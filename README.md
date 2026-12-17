@@ -36,3 +36,16 @@ ChessMaster uses a simple front-end web architecture built with HTML, CSS, and J
 - GitHub Pages hosts the deployed website.
 
 This architecture was selected because it is simple, free to host, and suitable for a school assignment. A backend server or database is not required for this project.
+### Implementation Plan
+
+The ChessMaster website was developed in the following steps:
+
+1. Created the basic website structure using HTML.
+2. Designed the website layout and appearance using CSS.
+3. Added chessboard interactions and game controls using JavaScript.
+4. Created three chess puzzles with scoring.
+5. Added six chess lessons and saved lesson progress using LocalStorage.
+6. Built the London System Opening Trainer.
+7. Uploaded the source code to GitHub.
+8. Deployed the website using GitHub Pages.
+9. Tested the website features to make sure they worked correctly.
