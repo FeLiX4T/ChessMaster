@@ -24,3 +24,15 @@ The chess rules library is loaded from esm.sh, so an internet connection is requ
 - Progress tracking
 - Computer opponent
 - Deployment and GitHub history
+### Architecture Decision
+
+ChessMaster uses a simple front-end web architecture built with HTML, CSS, and JavaScript.
+
+- HTML provides the website structure.
+- CSS handles the design and layout.
+- JavaScript controls chessboard interactions, puzzles, lessons, and the opening trainer.
+- LocalStorage saves lesson progress in the browser.
+- GitHub stores the source code and commit history.
+- GitHub Pages hosts the deployed website.
+
+This architecture was selected because it is simple, free to host, and suitable for a school assignment. A backend server or database is not required for this project.
