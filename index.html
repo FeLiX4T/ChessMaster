@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+  <title>ChessMaster | Learn Chess</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">♞</span> ChessMaster</a>
+    <span class="tagline">Learn. Practice. Improve.</span>
+  </header>
+
+  <main class="layout">
+    <section class="intro">
+      <p class="eyebrow">YOUR CHESS JOURNEY STARTS HERE</p>
+      <h1>Think better.<br><span>Play stronger.</span></h1>
+      <p class="intro-copy">Practice chess, explore positions, and build your skills one move at a time.</p>
+      <div class="stats">
+        <div class="stat"><strong id="move-count">0</strong><span>Moves played</span></div>
+        <div class="stat"><strong id="turn-label">White</strong><span>To move</span></div>
+      </div>
+    </section>
+
+    <section class="game-panel" aria-label="Chess practice">
+      <div class="panel-heading">
+        <div><p class="eyebrow">PRACTICE BOARD</p><h2>Free Play</h2></div>
+        <span class="live-pill"><span></span> Local game</span>
+      </div>
+      <div class="game-layout">
+        <div id="board" class="board" aria-label="Chessboard"></div>
+        <aside class="side-panel">
+          <div class="status-card">
+            <span class="small-label">GAME STATUS</span>
+            <p id="status">White to move</p>
+          </div>
+          <div class="moves-card">
+            <span class="small-label">MOVE HISTORY</span>
+            <ol id="move-list" class="move-list"><li class="empty">Your moves will appear here.</li></ol>
+          </div>
+          <div class="controls">
+            <button id="undo" class="button secondary">Undo</button>
+            <button id="restart" class="button primary">New game</button>
+          </div>
+        </aside>
+      </div>
+      <p class="help-text">Select one of your pieces, then select a highlighted square to move.</p>
+    </section>
+  </main>
+<section class="puzzle-section">
+  <div class="puzzle-header">
+    <p class="eyebrow">IMPROVE YOUR TACTICS</p>
+    <h2>Chess Puzzles</h2>
+    <p>Find the best move to win your opponent's queen.</p>
+  </div>
+
+  <div class="puzzle-container">
+    <div id="puzzle-board" class="board puzzle-board"></div>
+
+    <div class="puzzle-info">
+      <h3>Daily Challenge</h3>
+      <p>White to move</p>
+
+      <div class="puzzle-status" id="puzzle-status">
+        Find the winning move!
+      </div>
+
+      <div class="puzzle-score">
+        Score: <strong id="puzzle-score">0</strong>
+      </div>
+
+      <button id="puzzle-reset" class="button primary">
+        Restart Puzzle
+      </button>
+    </div><button id="puzzle-next" class="button primary" disabled>
+    Next Puzzle →
+</button>
+  </div>
+</section><!-- CHESS LESSONS -->
+
+<section class="lessons-section">
+
+  <div class="lessons-header">
+    <p class="eyebrow">LEARN AND IMPROVE</p>
+    <h2>Chess Lessons</h2>
+    <p>Master chess step by step.</p>
+  </div>
+
+  <div class="lesson-progress">
+    <span>Lessons completed:</span>
+    <strong id="lesson-progress">0 / 6</strong>
+  </div>
+
+  <div class="lessons-grid" id="lessons-grid"></div>
+
+  <div class="lesson-view" id="lesson-view">
+    <h3>Select a lesson to begin</h3>
+    <p>Your chess learning journey starts here.</p>
+  </div>
+
+</section><!-- OPENING TRAINER -->
+
+<section class="opening-section">
+
+  <div class="opening-header">
+    <p class="eyebrow">MASTER YOUR OPENINGS</p>
+    <h2>Opening Trainer</h2>
+    <p>Learn popular chess openings step by step.</p>
+  </div>
+
+  <div class="opening-container">
+
+    <div class="opening-board-area">
+
+      <div id="opening-board" class="board"></div>
+
+      <div class="opening-controls">
+
+        <button id="opening-prev">Previous</button>
+
+        <button id="opening-next">Next Move</button>
+
+        <button id="opening-reset">Restart</button>
+
+      </div>
+
+    </div>
+
+    <div class="opening-info">
+
+      <h3>London System</h3>
+
+      <p>A popular opening for White.</p>
+
+      <div class="opening-status" id="opening-status">
+        Press Next Move to begin.
+      </div>
+
+      <div class="opening-move">
+        <span>Current Move</span>
+        <strong id="opening-move">0 / 6</strong>
+      </div>
+
+      <div class="opening-explanation" id="opening-explanation">
+        Learn the London System from the beginning.
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+  <footer>ChessMaster · A learning project</footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
