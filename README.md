@@ -62,3 +62,23 @@ The following changes were reviewed during development:
 - Fixed the JavaScript file path so chess pieces and website functions load correctly.
 
 All main website features were checked after deployment.
+### Actual Test Results
+
+The deployed ChessMaster website was manually tested.
+
+| Test | Result |
+|---|---|
+| Website loads successfully | PASS |
+| CSS design displays correctly | PASS |
+| Chess pieces appear on the board | PASS |
+| New Game button works | PASS |
+| Undo button works | PASS |
+| Chess puzzles work | PASS |
+| Puzzle scoring works | PASS |
+| Six chess lessons work | PASS |
+| Lesson progress saves after refresh | PASS |
+| London System Opening Trainer works | PASS |
+
+**Overall Result:** PASS
+
+All listed features were confirmed working after deployment on GitHub Pages.
