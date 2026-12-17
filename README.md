@@ -82,3 +82,28 @@ The deployed ChessMaster website was manually tested.
 **Overall Result:** PASS
 
 All listed features were confirmed working after deployment on GitHub Pages.
+### Operations Handoff
+
+**Project:** ChessMaster
+
+**Deployed Website:** https://felix4t.github.io/ChessMaster/
+
+**Owner:** Project Developer (Student)
+
+**How to Operate:**
+1. Open the deployed website using the URL above.
+2. Use the chessboard to play chess.
+3. Use the Puzzles section to practice chess puzzles.
+4. Use the Lessons section to learn chess.
+5. Use the Opening Trainer to practice the London System.
+
+**Recovery Step:**
+If the website does not load or its design or features stop working:
+1. Check the GitHub repository for incorrect or missing files.
+2. Check the HTML file paths for CSS and JavaScript.
+3. Fix the issue in the local project.
+4. Upload the corrected files to GitHub and commit the changes.
+5. Wait for GitHub Pages to deploy the updated website.
+6. Refresh the website and test the features again.
+
+**Responsible Owner:** Project Developer (Student) is responsible for maintaining the source code, checking errors, and restoring the website if problems occur.
