@@ -49,3 +49,16 @@ The ChessMaster website was developed in the following steps:
 7. Uploaded the source code to GitHub.
 8. Deployed the website using GitHub Pages.
 9. Tested the website features to make sure they worked correctly.
+### Reviewed Diff
+
+The following changes were reviewed during development:
+
+- Added the ChessMaster dashboard and website layout.
+- Added the interactive chessboard and game controls.
+- Added chess puzzles with scoring and reset functionality.
+- Added six chess lessons with LocalStorage progress tracking.
+- Added the London System Opening Trainer.
+- Fixed the CSS file path to make the website design display correctly on GitHub Pages.
+- Fixed the JavaScript file path so chess pieces and website functions load correctly.
+
+All main website features were checked after deployment.
